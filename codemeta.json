@@ -1,0 +1,57 @@
+{
+  "@context": "https://w3id.org/codemeta/3.0",
+  "@type": "SoftwareSourceCode",
+  "name": "Peptide-Protein Docking and Molecular Dynamics Workflows",
+  "description": "Peptide structure prediction, protein-peptide docking and molecular dynamics workflows with local and HPC execution paths. Predicts peptide three-dimensional structures from sequence, relaxes them, and performs peptide-protein docking.",
+  "codeRepository": "https://github.com/Kuhfeldrf/peptide-md-docking",
+  "issueTracker": "https://github.com/Kuhfeldrf/peptide-md-docking/issues",
+  "license": "https://spdx.org/licenses/MIT",
+  "version": "1.0.0",
+  "softwareVersion": "1.0.0",
+  "dateModified": "2026-12-04",
+  "developmentStatus": "active",
+  "applicationCategory": "Bioinformatics",
+  "programmingLanguage": [
+    {
+      "@type": "ComputerLanguage",
+      "name": "Python"
+    },
+    {
+      "@type": "ComputerLanguage",
+      "name": "Shell"
+    }
+  ],
+  "keywords": [
+    "bioactive peptides",
+    "molecular docking",
+    "molecular dynamics",
+    "structure prediction"
+  ],
+  "author": [
+    {
+      "@type": "Person",
+      "givenName": "Russell F.",
+      "familyName": "Kuhfeld",
+      "@id": "https://orcid.org/0000-0002-4065-9729",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Oregon State University"
+      }
+    }
+  ],
+  "maintainer": {
+    "@type": "Person",
+    "givenName": "Russell F.",
+    "familyName": "Kuhfeld",
+    "@id": "https://orcid.org/0000-0002-4065-9729",
+    "affiliation": {
+      "@type": "Organization",
+      "name": "Oregon State University"
+    }
+  },
+  "identifier": "https://doi.org/10.5281/zenodo.20619285",
+  "referencePublication": {
+    "@type": "SoftwareSourceCode",
+    "identifier": "https://doi.org/10.5281/zenodo.20619285"
+  }
+}
